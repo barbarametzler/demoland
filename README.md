@@ -33,31 +33,3 @@ We combine pollutants into a single weighted air-pollution measure following sta
   See manuscript for details and citation.
 
 **Note:** Model outputs are reported as **percentage change from the OA mean baseline price per sqm**, rather than absolute prices (see manuscript for rationale).
-
----
-
-## Repository structure (suggested)
-- `data/`  
-  (Optional) local paths / symlinks to raw or intermediate data (not tracked)
-- `src/`  
-  reusable code (datasets, features, models, utils)
-- `notebooks/`  
-  exploratory notebooks (optional)
-- `scripts/`  
-  runnable pipelines (download/preprocess/train/eval/figures)
-- `outputs/`  
-  generated figures/tables/metrics (not tracked or partially tracked)
-
-If your repo already has a different structure, keep this section but update the paths to match.
-
----
-
-## Setup
-
-### 1) Create an environment
-Use conda or venv. Example (conda):
-
-```bash
-conda create -n demoland python=3.10 -y
-conda activate demoland
-pip install -r requirements.txt
